@@ -2,48 +2,36 @@
 
 **Your model isn’t dumb. Your `SKILL.md` is.**
 
-Frontier models got smarter. A lot of agent skills did not. This pack finds
-stale instructions, makes performance claims show receipts, and checks whether
-the next upgrade quietly set everything on fire.
+A three-skill lie detector for frontier-model instructions.
 
-Three memes. One unfunny rule: no claim without a baseline.
+Audit stale skills. Make performance claims show receipts. Catch upgrades that
+quietly set everything on fire.
 
-If a one-line change summons a 14-agent ceremony, this repo is for you.
+**One unfunny rule: no claim without a baseline.**
 
 ## Install
-
-After this repository is published:
 
 ```bash
 npx skills add paranoidandroid2124/sounds-like-a-skill-issue
 ```
 
-Install one skill when you do not need the whole set:
+For repo-scoped Codex use, copy the skills you want into `.agents/skills/`.
 
-```bash
-npx skills add paranoidandroid2124/sounds-like-a-skill-issue --skill skill-issue
-npx skills add paranoidandroid2124/sounds-like-a-skill-issue --skill trust-me-bro
-npx skills add paranoidandroid2124/sounds-like-a-skill-issue --skill this-is-fine
-```
+## Meet the suspects
 
-For repo-scoped Codex development, place selected directories under
-`$REPO_ROOT/.agents/skills/`. For a user-wide install, ask `$skill-installer`
-to install the selected paths from this GitHub repository. Restart Codex only
-if a newly installed skill does not appear.
-
-## The three suspects
-
-| Skill | Use it to |
+| Skill | What it catches |
 |---|---|
-| `$skill-issue` | Find out whether the problem is the skill, not the model. |
-| `$trust-me-bro` | Turn “it works, trust me” into paired, blind evidence. |
-| `$this-is-fine` | Check whether an upgrade started a tiny compatibility fire. |
+| `$skill-issue` | Bloated, stale, generic, or model-pinned instructions that no longer earn their tokens. |
+| `$trust-me-bro` | “It works” claims that cannot survive a pinned, paired, blind comparison. |
+| `$this-is-fine` | Trigger, tool, safety, and output drift after a model, harness, or API upgrade. |
 
 The loop is deliberately small:
 
 ```text
 skill issue? → show receipts → this is fine
 ```
+
+Saved you from one 14-agent ceremony? You know what the ⭐ is for.
 
 ## Quick start
 
