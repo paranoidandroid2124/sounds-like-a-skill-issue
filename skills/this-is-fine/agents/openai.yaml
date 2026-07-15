@@ -1,0 +1,4 @@
+interface:
+  display_name: "This Is Fine"
+  short_description: "Check whether an upgrade started a fire"
+  default_prompt: "Use $this-is-fine to check whether this skill still works after a model or harness update."

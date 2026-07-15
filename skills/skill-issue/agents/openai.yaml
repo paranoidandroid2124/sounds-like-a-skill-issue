@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Issue"
+  short_description: "Find out when the skill is the problem"
+  default_prompt: "Use $skill-issue to audit this agent skill and keep only instructions that measurably help."

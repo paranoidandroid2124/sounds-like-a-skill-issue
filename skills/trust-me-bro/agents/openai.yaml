@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trust Me, Bro"
+  short_description: "Make skill claims bring receipts"
+  default_prompt: "Use $trust-me-bro to compare this skill against a no-skill baseline with blind evaluation."
